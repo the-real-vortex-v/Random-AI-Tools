@@ -1,6 +1,12 @@
 # The most complete project here so far is Ripweb. I will discuss others as they are finished or nearly finished.
 
+
 [ripweb_enterprise_documentation.md](https://github.com/user-attachments/files/34450556/ripweb_enterprise_documentation.md)
+
+## Other notable finished/mostly finished scripts.
+
+hug_down.py - an interactive huggingface model downloader/joiner/converter. Allows users to anwser prompted questions to guide them through downloading,joining and converting from safetensors to either llama model (just makes a model file) or gguf (uses the gf conversion scripts and quantizer to convert the downloaded model). Just run the script and it will ask you for the url of the model or put the url on the same command line as the script.
+
 # RipWeb Enterprise 🌐📦
 
 **RipWeb Enterprise** is an advanced, self-contained, single-file multi-site namespace gateway, live scraper proxy, and offline packaging suite written in pure Python (utilizing only standard library modules with zero external dependencies). 
